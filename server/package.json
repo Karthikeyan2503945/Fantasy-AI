@@ -1,0 +1,31 @@
+{
+  "name": "fantasy-ai-server",
+  "version": "1.0.0",
+  "description": "Backend API server for Fantasy AI SaaS connecting to Supabase PostgreSQL",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test tests/*.test.js",
+    "test:db": "node test-db.js",
+    "init:db": "node src/database/initDb.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.15.0",
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^8.7.5",
+    "google-auth-library": "^11.3.4",
+    "helmet": "^8.3.0",
+    "jsonwebtoken": "^9.0.2",
+    "mammoth": "^1.13.0",
+    "multer": "^2.5.0",
+    "nodemailer": "^10.6.2",
+    "openai": "^7.66.0",
+    "pdf-parse": "^1.1.1",
+    "pg": "^8.13.1"
+  }
+}
